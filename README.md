@@ -1,51 +1,18 @@
-# Ui Components
+# UI Components
 
-## Görsel Yapı
+Small, reusable interface components built with **HTML, CSS and JavaScript**. Each component is self-contained in its own folder, so you can open it in a browser or copy it into another project.
 
-<div align="start" width=100%>
-	<a href="https://github.com/devonicCEO/ui-components/cards">
-		<img src="assets/btns/CArds.png" width=50%>
-	</a>
-	<p>-----------------------------------------------------------------</p>
-	<br>
+## Cards
 
-<!-- <a href="https://github.com/devonicCEO/ui-components">
-    	<img src="assets/btns/Cyber-Security.png" width=50% align="top">
-    </a>
-    <img src="assets/cyber-security-card.png" width=40% align="top">
-    <p>-----------------------------------------------------------------</p>
-    <br> -->
-<!--
-<a href="#ios-apps">
-    	<img src="assets/btns/Frontend Procects.png" width=50% align="top">
-    </a>
-    <img src="assets/frontend projects cards (1).png" width=40% align="top"> -->
+| Component | Live demo | Preview |
+| --- | --- | --- |
+| [FAQ Accordion](cards/faq_accordion/) | [Open ↗](https://faq-acardion.web.app/) | <img src="cards/faq_accordion/preview.jpg" width="260" alt="FAQ Accordion"> |
+| [Product Preview Card](cards/Product-Preview-Card-Component/) | – | <img src="cards/Product-Preview-Card-Component/design/desktop-preview.jpg" width="260" alt="Product Preview Card"> |
 
-</div>
+## Use a component
 
-## Ana Repolar
+No build step is needed. Open the component's `index.html` in your browser, or copy its HTML and CSS into your project.
 
-### Buttons
+## Deployment
 
-- [Buttons Repo](https://github.com/devonicCEO/ui-components/buttons)
-  <!-- - [Repo README](https://github.com/devonicCEO/frontend-projects#readme) -->
-  <!--
-
-### Cyber Security Tools Projects
-
-Python ile yazılmış Siber Güvenlik Toolları
-
-- [Cards Repo](https://github.com/devonicCEO/ui-components/cards)
-- [Repo README](https://github.com/devonicCEO/cyber-security-tools#readme)
-
-<!-- ### Python Projects
-
-Python ile yazılmış projeleri burada bulabilirsiniz.
-
-- [iOS Apps Repo](https://github.com/devonicCEO/Python-Projects)
-- [Repo README](https://github.com/devonicCEO/Python-Projects#readme) -->
-
-<!-- ### Diğer Repolar -->
-
-<!-- - [Design Systems Repo](https://github.com/YOUR-USERNAME/design-systems) -->
-<!-- - [Experiment Lab Repo](https://github.com/YOUR-USERNAME/experiment-lab) -->
+The FAQ Accordion is deployed to Firebase Hosting automatically by GitHub Actions on every push to `main`.
